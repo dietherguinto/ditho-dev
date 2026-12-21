@@ -1,0 +1,9 @@
+.firebase/
+firebase-debug.log
+*.log
+.vscode/
+.wrangler/
+node_modules/
+.DS_Store
+Thumbs.db
+unused-assets/
