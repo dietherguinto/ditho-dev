@@ -10,7 +10,7 @@
 	<meta name="description" content="Android apps written in Java: Fish Classifier, Docufy and Profilenyo.">
 	<link rel="canonical" href="https://ditho.dev/mobile">
 	<meta property="og:type" content="website">
-	<meta property="og:site_name" content="Diether Cayl Guinto">
+	<meta property="og:site_name" content="Diether Guinto">
 	<meta property="og:title" content="Mobile Projects · Diether Cayl Guinto">
 	<meta property="og:description" content="Android apps written in Java: Fish Classifier, Docufy and Profilenyo.">
 	<meta property="og:url" content="https://ditho.dev/mobile">
@@ -18,237 +18,175 @@
 	<meta property="og:image:width" content="1200">
 	<meta property="og:image:height" content="630">
 	<meta name="twitter:card" content="summary_large_image">
+	<meta name="theme-color" content="#F5F0E8">
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
-	<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-	<link rel="stylesheet" href="fonts/fa/css/all.css">
-	<link rel="stylesheet" href="style-global.css">
-	<link rel="stylesheet" href="style-project-item.css">
-	<link rel="stylesheet" href="responsive-project-item.css">
-	<script src="js/jquery.js"></script>
-	<script src="js/scripts.js"></script>
+	<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="/fonts/fa/css/all.css">
+	<link rel="stylesheet" href="/style.css">
 </head>
-<body id="home">
+<body>
+	<a class="skip" href="#main">Skip to content</a>
 
-
-	<header>
-		<div class="container flex-sb-aic">
-			
-			<a href="/" class="logo">
-				<h1>Cayl Guinto</h1>
-			</a>
-
-			<div class="menublock">
-				<a href="javascript:void();" class="showmenu"><i class="fa-solid fa-bars"></i></a>
-				<a href="javascript:void();" class="hidemenu"><i class="fa-solid fa-xmark"></i></a>
-				<nav id="headnav">
-					<ul>
-						<li><a href="/">About Me</a></li>
-						<li class="active"><a href="projects">Projects</a></li>
-						<li><a href="contact-me">Contact</a></li>
-					</ul>
-				</nav>
-			</div>
-
+	<header class="top">
+		<div class="wrap">
+			<a href="/" class="name-mark">Diether Guinto<span>.</span></a>
+			<nav aria-label="Main">
+				<a href="/#about">About</a>
+				<a href="/#experience">Experience</a>
+				<a href="/#projects" aria-current="page">Projects</a>
+				<a href="/#contact">Contact</a>
+			</nav>
 		</div>
 	</header>
-	<!--header-->
 
-
-
-
-
-
-
-<!-- Project summary -->
-	<section class="projects" id="projects">
-		<div class="container">
-			<div id="title2">
-				<h1>Mobile Applications</h1>
+	<main id="main">
+		<div class="page-head">
+			<div class="wrap">
+				<a class="back" href="/#projects">← Back to projects</a>
+				<h1 class="display">Mobile<br>apps</h1>
+				<p class="lead">Three Android apps written in Java, from a pandemic-era QR profiler to a machine-learning thesis.</p>
+				<nav class="toc" aria-label="On this page"><a href="#fish-classifier">Fish Classifier</a><span>/</span><a href="#docufy">Docufy</a><span>/</span><a href="#profilenyo">Profilenyo</a></nav>
 			</div>
-			<div class="project-item">
-				<div>
-					<h2 id="fish-classifier">Fish Classifier (2024)</h2>
-				</div>
-				<div class="description">
-					<div class="text">
-						<h3>Introduction</h3>
-						<p>
-							Fish Classifier is a fish image classification application developed in Java using Android Studio as part of our final thesis project.
-						</p>
-						<p>
-							This mobile application integrates a Convolutional Neural Network (CNN) model, trained by our research team, which utilizes Local Binary Patterns (LBP) for feature extraction to accurately identify fish species. The model achieves a 92.58% accuracy in fish image classification.
-						</p>
-					</div>
-				</div>	
-				
-				<div class="description grid reverse">
-					<div class="visual">
-						<img src="images/mobile/fish-0.webp" alt="Fish Classifier camera screen, ready to capture a fish photo">
-					</div>
-					<div class="text">
-						<h3>Real Time Camera</h3>
-						<p>
-							Key features of the application include real-time camera functionality, allowing users to capture a photo of a fish or upload one from their gallery.
-						</p>
-					</div>
-				</div>	
+		</div>
 
-				<div class="description grid normal">
-					<div class="visual">
-						<img src="images/mobile/fish-1.webp" alt="Fish Classifier result identifying a tilapia, with confidence scores">
+		<section class="block" id="fish-classifier">
+			<div class="wrap">
+				<header class="block-head"><span class="num">01 · 2024 · Thesis project</span><h2>Fish Classifier</h2></header>
+				<div class="block-body">
+					<p>Fish Classifier is a fish image classification app developed in Java using Android Studio as our final thesis project.</p>
+					<p>It runs a Convolutional Neural Network (CNN) model, trained by our research team, that uses Local Binary Patterns (LBP) for feature extraction to identify fish species commonly found in the Philippines.</p>
+					<dl class="facts">
+						<div><dt>Accuracy</dt><dd>92.58%</dd></div>
+						<div><dt>Platform</dt><dd>Android</dd></div>
+						<div><dt>Stack</dt><dd><span class="techs"><span class="tech"><i class="fa-brands fa-java" aria-hidden="true"></i>Java</span><span class="tech"><i class="logo" style="--src:url(/images/logos/androidstudio.svg)" aria-hidden="true"></i>Android Studio</span><span class="tech">CNN</span><span class="tech">LBP</span></span></dd></div>
+						<div><dt>Context</dt><dd>B.S. Computer Science thesis, New Era University</dd></div>
+						<div><dt>Source</dt><dd><a href="https://github.com/dietherguinto/Fish-Classifier" target="_blank" rel="noopener">github.com/dietherguinto/Fish-Classifier ↗</a></dd></div>
+					</dl>
+					<div class="feature">
+						<div class="frame t-fish"><img src="/images/mobile/fish-0.webp" alt="Fish Classifier camera screen, ready to capture a fish photo" loading="lazy"></div>
+						<div class="text">
+							<h3>Real-time camera</h3>
+							<p>Users can capture a photo of a fish with the camera or upload one from their gallery.</p>
+						</div>
 					</div>
-					<div class="text">
-						<h3>Prediction Result</h3>
-						<p>
-							The application then processes the image using the integrated model and provides the predicted classification, along with relevant information such as the confidence level for each fish class.
-						</p>
+					<div class="feature flip">
+						<div class="frame t-fish"><img src="/images/mobile/fish-1.webp" alt="Fish Classifier result identifying a tilapia, with confidence scores" loading="lazy"></div>
+						<div class="text">
+							<h3>Prediction result</h3>
+							<p>The app runs the image through the integrated model and returns the predicted species with the confidence level for each fish class.</p>
+						</div>
 					</div>
-				</div>	
-				<div class="description grid reverse">
-					<div class="visual">
-						<img src="images/mobile/fish-2.webp" alt="Fish Classifier information page about the tilapia">
-					</div>
-					<div class="text">
-						<h3>Additional Information</h3>
-						<p>
-							Additionally, users can access supplementary information for the predicted fish, including trivia and reference images, to verify the accuracy of the classification.
-						</p>
-					</div>
-				</div>	
-			</div>
-
-
-			<div class="project-item">
-				<div>
-					<h2 id="docufy">Docufy (2023)</h2>
-				</div>
-				<div class="description">
-					<div class="text">
-						<h3>Introduction</h3>
-						<p>
-							Docufy is a straightforward document management system developed in Java using Android Studio, designed to store, manage, and share documents online.
-						</p>
-						<p>
-							The name Docufy is derived from "document" and "simplify," reflecting its purpose of simplifying document management.
-						</p>
-					</div>
-				</div>	
-				
-				<div class="description grid normal">
-					<div class="visual">
-						<img src="images/mobile/docufy-0.webp" alt="Docufy log-in, sign-up and dashboard screens">
-					</div>
-					<div class="text">
-						<h3>Log-In and Registration</h3>
-						<p>
-							By integrating Google's Firebase API, Docufy makes account creation and management faster and more efficient.
-						</p>
-					</div>
-				</div>	
-
-				<div class="description grid reverse">
-					<div class="visual">
-						<img src="images/mobile/docufy-1.webp" alt="Docufy screens for creating and sharing folders">
-					</div>
-					<div class="text">
-						<h3>Folder Creation & Sharing</h3>
-						<p>
-							Docufy supports the creation of multiple and nested folders, with customizable access settings, allowing folders to be shared with all users or restricted to specific individuals.
-						</p>
-					</div>
-				</div>	
-				<div class="description grid normal">
-					<div class="visual">
-						<img src="images/mobile/docufy-2.webp" alt="Docufy folder menus with file actions">
-					</div>
-					<div class="text">
-						<h3>Features</h3>
-						<p>
-							The app offers advanced search capabilities, enabling users to search for files or folders by name or extension. Basic file management features include uploading, deleting, moving, copying, and renaming files or folders.
-						</p>
-					</div>
-				</div>	
-				<div class="description grid reverse">
-					<div class="visual">
-						<img src="images/mobile/docufy-3.webp" alt="Docufy viewing a PDF and an image, with download options">
-					</div>
-					<div class="text">
-						<h3>File Viewing and Downloading</h3>
-						<p>
-							Once uploaded, files such as images and PDFs can be viewed directly within the Docufy app, and users have the option to download files to their local device.
-						</p>
-					</div>
-				</div>	
-			</div>
-
-
-			<div class="project-item">
-				<div>
-					<h2 id="profilenyo">Profilenyo (2022)</h2>
-				</div>
-				
-				<div class="description grid reverse">
-					<div class="visual">
-						<img src="images/mobile/profilenyo-0.webp" alt="Profilenyo splash and welcome screens">
-					</div>
-					<div class="text">
-						<h3>Introduction</h3>
-						<p>
-							Profilenyo is a profile application developed in Java using Android Studio that generates and scans QR codes to instantly record and profile user information.
-						</p>
-						<p>
-							The name Profilenyo is a combination of "profile" and "niyo," a Tagalog word meaning "you" or "them," referring to the user, resulting in Profilenyo.
-						</p>
-					</div>
-				</div>	
-				<div class="single-image">
-					<div class="visual">
-						<img src="images/mobile/profilenyo-1.webp" alt="Profilenyo account creation and log-in screens">
+					<div class="feature">
+						<div class="frame t-fish"><img src="/images/mobile/fish-2.webp" alt="Fish Classifier information page about the tilapia" loading="lazy"></div>
+						<div class="text">
+							<h3>Additional information</h3>
+							<p>Users can open more information about the predicted fish, including trivia and reference images, to double-check the result.</p>
+						</div>
 					</div>
 				</div>
-
-				<div class="description">
-					<div class="text">
-						<h3>Signing Up & Logging</h3>
-						<p>
-							By utilizing Google's Firebase API, user information is securely stored online in a cloud database, allowing it to be accessed from different locations and devices while maintaining strict security standards.
-						</p>
-					</div>
-				</div>	
-				<div class="description grid normal">
-					<div class="visual">
-						<img src="images/mobile/profilenyo-2.webp" alt="Profilenyo user QR code and the QR scanner with scan log">
-					</div>
-					<div class="text">
-						<h3>QR Scanning</h3>
-						<p>
-							With the integration of various APIs, Profilenyo can generate QR codes that represent user profile links. When a QR code is scanned, it retrieves the respective user's information directly from the database.
-						</p>
-					</div>
-				</div>	
-
-				<div class="description grid reverse">
-					<div class="visual">
-						<img src="images/mobile/profilenyo-3.webp" alt="Profilenyo scan history and edit profile screens">
-					</div>
-					<div class="text">
-						<h3>History & Edit profile</h3>
-						<p>
-							Since Profilenyo stores its data in Firebase, the history of scanned profiles is automatically saved in the app's history section, allowing users to review this information at any time, as long as they are connected to the internet.
-						</p>
-						<p>
-							Additionally, Profilenyo allows users to edit their personal information, ensuring that any updates or corrections can be made easily in case of errors or changes. These edits are automatically reflected in the Firebase database, ensuring that the latest information is available across all devices and locations.
-						</p>
-					</div>
-				</div>	
 			</div>
+		</section>
 
-		</div>	
-	</section>
-	<!--projects-->
+		<section class="block" id="docufy">
+			<div class="wrap">
+				<header class="block-head"><span class="num">02 · 2023 · Android</span><h2>Docufy</h2></header>
+				<div class="block-body">
+					<p>Docufy is a document management app developed in Java using Android Studio, built to store, manage and share documents online.</p>
+					<p>The name comes from "document" and "simplify", which is what it sets out to do.</p>
+					<dl class="facts">
+						<div><dt>Platform</dt><dd>Android</dd></div>
+						<div><dt>Stack</dt><dd><span class="techs"><span class="tech"><i class="fa-brands fa-java" aria-hidden="true"></i>Java</span><span class="tech"><i class="logo" style="--src:url(/images/logos/androidstudio.svg)" aria-hidden="true"></i>Android Studio</span><span class="tech"><i class="logo" style="--src:url(/images/logos/firebase.svg)" aria-hidden="true"></i>Firebase</span></span></dd></div>
+						<div><dt>Source</dt><dd><a href="https://github.com/dietherguinto/Docufy" target="_blank" rel="noopener">github.com/dietherguinto/Docufy ↗</a></dd></div>
+					</dl>
+					<div class="feature">
+						<div class="frame t-docufy"><img src="/images/mobile/docufy-0.webp" alt="Docufy log-in, sign-up and dashboard screens" loading="lazy"></div>
+						<div class="text">
+							<h3>Log-in and registration</h3>
+							<p>Account creation and sign-in use Google's Firebase API.</p>
+						</div>
+					</div>
+					<div class="feature flip">
+						<div class="frame t-docufy"><img src="/images/mobile/docufy-1.webp" alt="Docufy screens for creating and sharing folders" loading="lazy"></div>
+						<div class="text">
+							<h3>Folders and sharing</h3>
+							<p>Users can create nested folders and choose who can access each one: everyone, or specific people.</p>
+						</div>
+					</div>
+					<div class="feature">
+						<div class="frame t-docufy"><img src="/images/mobile/docufy-2.webp" alt="Docufy folder menus with file actions" loading="lazy"></div>
+						<div class="text">
+							<h3>Search and file management</h3>
+							<p>Search finds files or folders by name or extension. Files and folders can be uploaded, deleted, moved, copied and renamed.</p>
+						</div>
+					</div>
+					<div class="feature flip">
+						<div class="frame t-docufy"><img src="/images/mobile/docufy-3.webp" alt="Docufy viewing a PDF and an image, with download options" loading="lazy"></div>
+						<div class="text">
+							<h3>Viewing and downloading</h3>
+							<p>Images and PDFs open directly inside the app, and any file can be downloaded to the device.</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
 
+		<section class="block" id="profilenyo">
+			<div class="wrap">
+				<header class="block-head"><span class="num">03 · 2022 · Android</span><h2>Profilenyo</h2></header>
+				<div class="block-body">
+					<p>Profilenyo is a profiling app developed in Java using Android Studio during the pandemic. It generates and scans QR codes to record who entered an establishment and when, without manual data entry.</p>
+					<p>The name combines "profile" with "niyo", Tagalog for "you" or "them".</p>
+					<dl class="facts">
+						<div><dt>Platform</dt><dd>Android</dd></div>
+						<div><dt>Stack</dt><dd><span class="techs"><span class="tech"><i class="fa-brands fa-java" aria-hidden="true"></i>Java</span><span class="tech"><i class="logo" style="--src:url(/images/logos/androidstudio.svg)" aria-hidden="true"></i>Android Studio</span><span class="tech"><i class="logo" style="--src:url(/images/logos/firebase.svg)" aria-hidden="true"></i>Firebase</span><span class="tech">QR codes</span></span></dd></div>
+						<div><dt>Source</dt><dd><a href="https://github.com/dietherguinto/Profilenyo" target="_blank" rel="noopener">github.com/dietherguinto/Profilenyo ↗</a></dd></div>
+					</dl>
+					<div class="feature">
+						<div class="frame t-profilenyo"><img src="/images/mobile/profilenyo-0.webp" alt="Profilenyo splash and welcome screens" loading="lazy"></div>
+						<div class="text">
+							<h3>First launch</h3>
+							<p>The splash and welcome screens users see when they first open the app.</p>
+						</div>
+					</div>
+					<div class="feature wide">
+						<div class="frame t-profilenyo"><img src="/images/mobile/profilenyo-1.webp" alt="Profilenyo account creation and log-in screens" loading="lazy"></div>
+						<div class="text">
+							<h3>Sign-up and log-in</h3>
+							<p>User information is stored in a Firebase cloud database, so it can be reached from any device or location.</p>
+						</div>
+					</div>
+					<div class="feature">
+						<div class="frame t-profilenyo"><img src="/images/mobile/profilenyo-2.webp" alt="Profilenyo user QR code and the QR scanner with scan log" loading="lazy"></div>
+						<div class="text">
+							<h3>QR scanning</h3>
+							<p>Each user gets a QR code that links to their profile. Scanning it pulls that user's information straight from the database.</p>
+						</div>
+					</div>
+					<div class="feature flip">
+						<div class="frame t-profilenyo"><img src="/images/mobile/profilenyo-3.webp" alt="Profilenyo scan history and edit profile screens" loading="lazy"></div>
+						<div class="text">
+							<h3>History and profile editing</h3>
+							<p>Every scan is saved to a history the user can review at any time.</p>
+							<p>Users can edit their own details, and the changes sync to Firebase so every device sees the latest version.</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<div class="wrap">
+			<nav class="next" aria-label="More">
+				<a href="/#projects">← All projects</a>
+				<a href="/#contact">Get in touch →</a>
+			</nav>
+		</div>
+	</main>
+
+	<footer class="foot">
+		<div class="wrap">
+			<span>© 2026 Diether Guinto</span>
+			<span>Hand-coded in HTML &amp; CSS · <a href="https://github.com/dietherguinto/ditho-dev" target="_blank" rel="noopener">Source</a></span>
+		</div>
+	</footer>
 </body>
 </html>

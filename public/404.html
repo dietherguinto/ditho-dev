@@ -3,59 +3,47 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>Page not found · Diether Cayl Guinto</title>
+	<title>Page not found · Diether Guinto</title>
+	<meta name="robots" content="noindex">
 	<link rel="icon" type="image/svg+xml" href="/favicon.svg">
 	<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 	<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-	<meta name="robots" content="noindex">
+	<meta name="theme-color" content="#F5F0E8">
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
-	<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
-	<link rel="stylesheet" href="/fonts/fa/css/all.css">
-	<link rel="stylesheet" href="/style-global.css">
-	<link rel="stylesheet" href="/style-contact-me.css">
-	<link rel="stylesheet" href="/style-responsive.css">
-	<script src="/js/jquery.js"></script>
-	<script src="/js/scripts.js"></script>
-	<style>
-		.not-found { min-height: 70vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 40px 20px; }
-		.not-found h1 { font-family: 'Bebas Neue', sans-serif; font-size: 96px; line-height: 1; margin: 0; }
-		.not-found h2 { font-family: 'Bebas Neue', sans-serif; font-size: 36px; margin: 8px 0 16px; }
-		.not-found p { max-width: 420px; margin: 0 0 28px; }
-		.not-found .links { display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; }
-	</style>
+	<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="/style.css">
 </head>
-<body id="home">
-
-	<header>
-		<div class="container flex-sb-aic">
-			<a href="/" class="logo">
-				<h1>Cayl Guinto</h1>
-			</a>
-			<div class="menublock">
-				<a href="javascript:void(0);" class="showmenu"><i class="fa-solid fa-bars"></i></a>
-				<a href="javascript:void(0);" class="hidemenu"><i class="fa-solid fa-xmark"></i></a>
-				<nav id="headnav">
-					<ul>
-						<li><a href="/">About Me</a></li>
-						<li><a href="/projects">Projects</a></li>
-						<li><a href="/contact-me">Contact</a></li>
-					</ul>
-				</nav>
-			</div>
+<body>
+	<header class="top">
+		<div class="wrap">
+			<a href="/" class="name-mark">Diether Guinto<span>.</span></a>
+			<nav aria-label="Main">
+				<a href="/#about">About</a>
+				<a href="/#experience">Experience</a>
+				<a href="/#projects">Projects</a>
+				<a href="/#contact">Contact</a>
+			</nav>
 		</div>
 	</header>
 
-	<main class="not-found">
-		<h1>404</h1>
-		<h2>Page not found</h2>
-		<p>The page you are looking for doesn't exist or has moved.</p>
-		<div class="links">
-			<a href="/"><button>Back to home</button></a>
-			<a href="/projects"><button>See projects</button></a>
+	<main class="hero">
+		<div class="wrap">
+			<p class="kicker">Error 404</p>
+			<h1 class="display">Page not<br><span class="last">found</span></h1>
+			<p class="pitch" style="margin-top:32px">The page you're looking for doesn't exist or has moved.</p>
+			<div class="links">
+				<a href="/">Back to home</a>
+				<a href="/#projects">See projects</a>
+			</div>
 		</div>
 	</main>
 
+	<footer class="foot">
+		<div class="wrap">
+			<span>© 2026 Diether Guinto</span>
+			<span>Hand-coded in HTML &amp; CSS · <a href="https://github.com/dietherguinto/ditho-dev" target="_blank" rel="noopener">Source</a></span>
+		</div>
+	</footer>
 </body>
 </html>

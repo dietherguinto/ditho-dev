@@ -10,7 +10,7 @@
 	<meta name="description" content="UI mock-ups and design work by Diether Cayl Guinto.">
 	<link rel="canonical" href="https://ditho.dev/mockup">
 	<meta property="og:type" content="website">
-	<meta property="og:site_name" content="Diether Cayl Guinto">
+	<meta property="og:site_name" content="Diether Guinto">
 	<meta property="og:title" content="Mock-up Designs · Diether Cayl Guinto">
 	<meta property="og:description" content="UI mock-ups and design work by Diether Cayl Guinto.">
 	<meta property="og:url" content="https://ditho.dev/mockup">
@@ -18,124 +18,95 @@
 	<meta property="og:image:width" content="1200">
 	<meta property="og:image:height" content="630">
 	<meta name="twitter:card" content="summary_large_image">
+	<meta name="theme-color" content="#F5F0E8">
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
-	<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-	<link rel="stylesheet" href="fonts/fa/css/all.css">
-	<link rel="stylesheet" href="style-global.css">
-	<link rel="stylesheet" href="style-project-item.css">
-	<link rel="stylesheet" href="responsive-project-item.css">
-	<script src="js/jquery.js"></script>
-	<script src="js/scripts.js"></script>
+	<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="/fonts/fa/css/all.css">
+	<link rel="stylesheet" href="/style.css">
 </head>
-<body id="home">
+<body>
+	<a class="skip" href="#main">Skip to content</a>
 
-
-	<header>
-		<div class="container flex-sb-aic">
-			
-			<a href="/" class="logo">
-				<h1>Cayl Guinto</h1>
-			</a>
-
-			<div class="menublock">
-				<a href="javascript:void();" class="showmenu"><i class="fa-solid fa-bars"></i></a>
-				<a href="javascript:void();" class="hidemenu"><i class="fa-solid fa-xmark"></i></a>
-				<nav id="headnav">
-					<ul>
-						<li><a href="/">About Me</a></li>
-						<li class="active"><a href="projects">Projects</a></li>
-						<li><a href="contact-me">Contact</a></li>
-					</ul>
-				</nav>
-			</div>
-
+	<header class="top">
+		<div class="wrap">
+			<a href="/" class="name-mark">Diether Guinto<span>.</span></a>
+			<nav aria-label="Main">
+				<a href="/#about">About</a>
+				<a href="/#experience">Experience</a>
+				<a href="/#projects" aria-current="page">Projects</a>
+				<a href="/#contact">Contact</a>
+			</nav>
 		</div>
 	</header>
-	<!--header-->
 
-
-
-
-
-
-
-<!-- Project summary -->
-	<section class="projects" id="projects">
-		<div class="container">
-			<div id="title2">
-				<h1>Mock-Up Design</h1>
-			</div>
-			
-
-
-			<div class="project-item">
-				<div>
-					<h2 id="komunika">Komunika (2022)</h2>
-				</div>
+	<main id="main">
+		<div class="page-head">
+			<div class="wrap">
+				<a class="back" href="/#projects">← Back to projects</a>
+				<h1 class="display">Design work</h1>
+				<p class="lead">A Figma prototype for a messaging and organization app.</p>
 				
-				<div class="description grid normal">
-					<div class="visual">
-						<img src="images/mockup/Group 5.webp" alt="Komunika calendar, inbox and profile screens">
-					</div>
-					<div class="text">
-						<h3>Introduction</h3>
-						<p>
-							This mockup, designed in Figma, is for a messaging application called Komunika. The app name Komunika is derived from the word "Komunikasyon," the Tagalog term for communication, and is a shortened version emphasizing ease and simplicity. 
-						</p>
-						<p>
-							The design highlights the integration of a calendar and event reminders, helping users stay updated on upcoming events. Komunika is a multi-purpose app, combining messaging, event management, and cloud drive functionality, offering a comprehensive solution for communication and organization.
-						</p>
-						<p>
-							The interactive mockup design for Komunika can be accessed 
-							<a href="https://www.figma.com/proto/AAwEyoUk7203oKuBFp4LC1/Final-Mock-Up-(Copy)?node-id=204-7896&node-type=canvas&t=TwfbTNbj40DHM2UU-1&scaling=scale-down&content-scaling=fixed&page-id=204%3A6840&starting-point-node-id=204%3A7896" target="_blank">
-								here.</a>
-						</p>
-					</div>
-				</div>	
-
-				<div class="description grid reverse">
-					<div class="visual">
-						<img src="images/mockup/Group 1.webp" alt="Komunika log-in and sign-up screens">
-					</div>
-					<div class="text">
-						<h3>Logging and Signing Up Designs</h3>
-					</div>
-				</div>	
-
-				<div class="description grid normal">
-					<div class="visual">
-						<img src="images/mockup/Group 2.webp" alt="Komunika inbox and group conversation screens">
-					</div>
-					<div class="text">
-						<h3>Inbox & Conversation Design</h3>
-					</div>
-				</div>	
-
-				<div class="description grid reverse">
-					<div class="visual">
-						<img src="images/mockup/Group 3.webp" alt="Komunika calendar dashboard and event reminder screens">
-					</div>
-					<div class="text">
-						<h3>Calendar Reminder Design</h3>
-					</div>
-				</div>	
-
-				<div class="description grid normal">
-					<div class="visual">
-						<img src="images/mockup/Group 4.webp" alt="Komunika folder dashboard, file preview and images screens">
-					</div>
-					<div class="text">
-						<h3>Folder & File Preview Design</h3>
-					</div>
-				</div>	
 			</div>
+		</div>
 
-		</div>	
-	</section>
-	<!--projects-->
+		<section class="block" id="komunika">
+			<div class="wrap">
+				<header class="block-head"><span class="num">01 · 2022 · UI design</span><h2>Komunika</h2></header>
+				<div class="block-body">
+					<p>Komunika is a Figma design for an app that combines messaging, event reminders and a cloud drive. The name is short for "Komunikasyon", Tagalog for communication.</p>
+					<p>The design centers on a calendar with event reminders, so users stay on top of what is coming up.</p>
+					<dl class="facts">
+						<div><dt>Tool</dt><dd><span class="techs"><span class="tech"><i class="fa-brands fa-figma" aria-hidden="true"></i>Figma</span></span></dd></div>
+						<div><dt>Prototype</dt><dd><a href="https://www.figma.com/proto/AAwEyoUk7203oKuBFp4LC1/Final-Mock-Up-(Copy)?node-id=204-7896&amp;node-type=canvas&amp;t=TwfbTNbj40DHM2UU-1&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=204%3A6840&amp;starting-point-node-id=204%3A7896" target="_blank" rel="noopener">Open the interactive prototype</a></dd></div>
+					</dl>
+					<div class="feature">
+						<div class="frame t-komunika"><img src="/images/mockup/Group 5.webp" alt="Komunika calendar, inbox and profile screens" loading="lazy"></div>
+						<div class="text">
+							<h3>Overview</h3>
+							<p>Calendar, inbox and profile at a glance.</p>
+						</div>
+					</div>
+					<div class="feature flip">
+						<div class="frame t-komunika"><img src="/images/mockup/Group 1.webp" alt="Komunika log-in and sign-up screens" loading="lazy"></div>
+						<div class="text">
+							<h3>Log-in and sign-up</h3>
+						</div>
+					</div>
+					<div class="feature">
+						<div class="frame t-komunika"><img src="/images/mockup/Group 2.webp" alt="Komunika inbox and group conversation screens" loading="lazy"></div>
+						<div class="text">
+							<h3>Inbox and conversations</h3>
+						</div>
+					</div>
+					<div class="feature flip">
+						<div class="frame t-komunika"><img src="/images/mockup/Group 3.webp" alt="Komunika calendar dashboard and event reminder screens" loading="lazy"></div>
+						<div class="text">
+							<h3>Calendar reminders</h3>
+						</div>
+					</div>
+					<div class="feature">
+						<div class="frame t-komunika"><img src="/images/mockup/Group 4.webp" alt="Komunika folder dashboard, file preview and images screens" loading="lazy"></div>
+						<div class="text">
+							<h3>Folders and file preview</h3>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<div class="wrap">
+			<nav class="next" aria-label="More">
+				<a href="/#projects">← All projects</a>
+				<a href="/#contact">Get in touch →</a>
+			</nav>
+		</div>
+	</main>
 
+	<footer class="foot">
+		<div class="wrap">
+			<span>© 2026 Diether Guinto</span>
+			<span>Hand-coded in HTML &amp; CSS · <a href="https://github.com/dietherguinto/ditho-dev" target="_blank" rel="noopener">Source</a></span>
+		</div>
+	</footer>
 </body>
 </html>

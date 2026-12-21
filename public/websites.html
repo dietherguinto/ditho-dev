@@ -7,147 +7,106 @@
 	<link rel="icon" type="image/svg+xml" href="/favicon.svg">
 	<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 	<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-	<meta name="description" content="Web projects, including a Laravel page analytics dashboard and this portfolio.">
+	<meta name="description" content="Page Analytics, a Laravel dashboard for website traffic.">
 	<link rel="canonical" href="https://ditho.dev/websites">
 	<meta property="og:type" content="website">
-	<meta property="og:site_name" content="Diether Cayl Guinto">
+	<meta property="og:site_name" content="Diether Guinto">
 	<meta property="og:title" content="Web Projects · Diether Cayl Guinto">
-	<meta property="og:description" content="Web projects, including a Laravel page analytics dashboard and this portfolio.">
+	<meta property="og:description" content="Page Analytics, a Laravel dashboard for website traffic.">
 	<meta property="og:url" content="https://ditho.dev/websites">
 	<meta property="og:image" content="https://ditho.dev/images/og-card.jpg">
 	<meta property="og:image:width" content="1200">
 	<meta property="og:image:height" content="630">
 	<meta name="twitter:card" content="summary_large_image">
+	<meta name="theme-color" content="#F5F0E8">
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
-	<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-	<link rel="stylesheet" href="fonts/fa/css/all.css">
-	<link rel="stylesheet" href="style-global.css">
-	<link rel="stylesheet" href="style-project-item.css">
-	<link rel="stylesheet" href="responsive-project-item.css">
-	<script src="js/jquery.js"></script>
-	<script src="js/scripts.js"></script>
+	<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="/fonts/fa/css/all.css">
+	<link rel="stylesheet" href="/style.css">
 </head>
-<body id="home">
+<body>
+	<a class="skip" href="#main">Skip to content</a>
 
-
-	<header>
-		<div class="container flex-sb-aic">
-			
-			<a href="/" class="logo">
-				<h1>Cayl Guinto</h1>
-			</a>
-
-			<div class="menublock">
-				<a href="javascript:void();" class="showmenu"><i class="fa-solid fa-bars"></i></a>
-				<a href="javascript:void();" class="hidemenu"><i class="fa-solid fa-xmark"></i></a>
-				<nav id="headnav">
-					<ul>
-						<li><a href="/">About Me</a></li>
-						<li class="active"><a href="projects">Projects</a></li>
-						<li><a href="contact-me">Contact</a></li>
-					</ul>
-				</nav>
-			</div>
-
+	<header class="top">
+		<div class="wrap">
+			<a href="/" class="name-mark">Diether Guinto<span>.</span></a>
+			<nav aria-label="Main">
+				<a href="/#about">About</a>
+				<a href="/#experience">Experience</a>
+				<a href="/#projects" aria-current="page">Projects</a>
+				<a href="/#contact">Contact</a>
+			</nav>
 		</div>
 	</header>
-	<!--header-->
 
-
-
-
-
-
-
-<!-- Project summary -->
-	<section class="projects" id="projects">
-		<div class="container">
-			<div id="title2">
-				<h1>Website Projects</h1>
-			</div>
-			<div class="project-item">
-				<div>
-					<h2 id="portfolio">Personal Web Portfolio (2024)</h2>
-				</div>
+	<main id="main">
+		<div class="page-head">
+			<div class="wrap">
+				<a class="back" href="/#projects">← Back to projects</a>
+				<h1 class="display">Web projects</h1>
+				<p class="lead">A Laravel dashboard that turns website traffic into readable charts.</p>
 				
-				<div class="description grid normal">
-					<div class="visual">
-						<img src="images/web/portfolio-0.webp" alt="The About Me page of this portfolio">
-					</div>
-					<div class="text">
-						<h3>Brief Description of the Site</h3>
-						<p>
-							This personal web portfolio highlights my projects, skills, and accomplishments in software development, offering a detailed view of my journey and expertise.
-							 Hosted on Cloudflare Pages and developed using standard HTML and CSS, the site features custom visuals designed in Figma, ensuring both functionality and aesthetic appeal. It provides a user-friendly experience, allowing visitors to explore my work in application development and web design.
-						</p>
-						<p>
-							In addition to showcasing my technical capabilities, the portfolio includes contact details for professional inquiries, making it easy for potential collaborators, clients, or employers to connect with me. 
-							The website serves as a dynamic representation of my career, reflecting my problem-solving approach, passion for innovation, and commitment to growth in the software industry.
-						</p>
-					</div>
-				</div>	
 			</div>
+		</div>
 
-
-			<div class="project-item">
-				<div>
-					<h2 id="analytics">Page Analytics (2023)</h2>
-				</div>
-				
-				<div class="description grid reverse">
-					<div class="visual">
-						<img src="images/web/analytics-0.webp" alt="Analytics dashboard with weekly visitor summary">
+		<section class="block" id="analytics">
+			<div class="wrap">
+				<header class="block-head"><span class="num">01 · 2023 · Web</span><h2>Page Analytics</h2></header>
+				<div class="block-body">
+					<p>A Laravel dashboard that turns raw web traffic into interactive charts. It loads about 9,500 rows of real traffic data from the City of Los Angeles website (October 2017 to July 2019) into MySQL.</p>
+					<p>It breaks visitors, sessions and bounce rate down by date, browser and device, and lets you compare one month with another.</p>
+					<p>This was a group project for a web development course. I wrote most of it, 23 of its 34 commits: the project setup, moving the data from flat CSV files into MySQL, the CSV import and its speed-up, and version 2 of the dashboard.</p>
+					<dl class="facts">
+						<div><dt>Platform</dt><dd>Web</dd></div>
+						<div><dt>Team</dt><dd>Group project, October to December 2023</dd></div>
+						<div><dt>Stack</dt><dd><span class="techs"><span class="tech"><i class="fa-brands fa-php" aria-hidden="true"></i>PHP</span><span class="tech"><i class="fa-brands fa-laravel" aria-hidden="true"></i>Laravel</span><span class="tech">MySQL</span><span class="tech">Chart.js</span></span></dd></div>
+						<div><dt>Source</dt><dd><a href="https://github.com/dietherguinto/web-analytics" target="_blank" rel="noopener">github.com/dietherguinto/web-analytics ↗</a></dd></div>
+					</dl>
+					<div class="feature">
+						<div class="frame t-analytics"><img src="/images/web/analytics-0.webp" alt="Analytics dashboard with weekly visitor summary" loading="lazy"></div>
+						<div class="text">
+							<h3>Overview</h3>
+							<p>A dashboard summarizes visitors, session length and bounce rate for the selected period.</p>
+						</div>
 					</div>
-					<div class="text">
-						<h3>Introduction</h3>
-						<p>
-							This page analytics website, developed using the Laravel framework with PHP for the backend and HTML/CSS for the frontend, tracks traffic to the Los Angeles city government website. It monitors key metrics such as daily visitors, average session duration, and bounce rate, with data visualized through the JSChart API for easy interpretation of user behavior.
-						</p>
+					<div class="feature flip">
+						<div class="frame t-analytics"><img src="/images/web/analytics-1.webp" alt="Device statistics with visitor, bounce rate and session charts" loading="lazy"></div>
+						<div class="text">
+							<h3>Device statistics</h3>
+							<p>Visitors are broken down by device, showing which devices have the longest sessions, the most visitors and the highest bounce rates.</p>
+						</div>
 					</div>
-				</div>	
-
-				<div class="description grid normal">
-					<div class="visual">
-						<img src="images/web/analytics-1.webp" alt="Device statistics with visitor, bounce rate and session charts">
+					<div class="feature">
+						<div class="frame t-analytics"><img src="/images/web/analytics-2.webp" alt="Browser statistics with a pie chart of visitors per browser" loading="lazy"></div>
+						<div class="text">
+							<h3>Browser statistics</h3>
+							<p>Visitors are also grouped by browser, such as Chrome and Safari, with day-to-day usage trends.</p>
+						</div>
 					</div>
-					<div class="text">
-						<h3>Device Statistics</h3>
-						<p>
-							The website categorizes visitor data by the devices used, allowing users to see which devices have the longest average sessions on the Los Angeles City website, as well as the number of visitors and bounce rates per device.
-						</p>
-					</div>
-				</div>	
-				<div class="description grid reverse">
-					<div class="visual">
-						<img src="images/web/analytics-2.webp" alt="Browser statistics with a pie chart of visitors per browser">
-					</div>
-					<div class="text">
-						<h3>Browser Statistics</h3>
-						<p>
-							In addition to device data, the website also analyzes visitor browser usage, categorizing them by browsers like Chrome and Safari, and providing statistics such as day-to-day browser usage trends.
-						</p>
-					</div>
-				</div>	
-				<div class="single-image">
-					<div class="visual">
-						<img src="images/web/analytics-3.webp" alt="Daily visitor reports on two screens">
+					<div class="feature wide">
+						<div class="frame t-analytics"><img src="/images/web/analytics-3.webp" alt="Daily visitor reports on two screens" loading="lazy"></div>
+						<div class="text">
+							<h3>Date statistics</h3>
+							<p>Data can be filtered by month to compare against previous months. Each day shows total visitors and the percentage change, so trends in visitor behavior stand out.</p>
+						</div>
 					</div>
 				</div>
-				<div class="description">
-					<div class="text">
-						<h3>Date statistics</h3>
-						<p>
-							Users can filter data by month to view past performance and compare it with previous months' statistics. For each day, the page presents detailed information, including total visitors, and also displays percentage changes to show trends in visitor behavior over time.
-					</div>
-				</div>	
 			</div>
+		</section>
+		<div class="wrap">
+			<nav class="next" aria-label="More">
+				<a href="/#projects">← All projects</a>
+				<a href="/#contact">Get in touch →</a>
+			</nav>
+		</div>
+	</main>
 
-		</div>	
-	</section>
-	<!--projects-->
-
+	<footer class="foot">
+		<div class="wrap">
+			<span>© 2026 Diether Guinto</span>
+			<span>Hand-coded in HTML &amp; CSS · <a href="https://github.com/dietherguinto/ditho-dev" target="_blank" rel="noopener">Source</a></span>
+		</div>
+	</footer>
 </body>
 </html>
