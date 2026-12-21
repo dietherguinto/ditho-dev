@@ -446,3 +446,14 @@
 /* Clickable contacts on the About page */
 .banner .contact-item a{ color: inherit; font: inherit; letter-spacing: inherit; text-decoration: none; }
 .banner .contact-item a:hover{ text-decoration: underline; }
+/* Contacts: same text size as the other boxes on mid-size screens, and never spill out */
+.banner .contact-item p{ overflow-wrap: anywhere; }
+@media(min-width:721px) and (max-width:1280px){
+	#content-box-3 .contact-item p{ font-size: 15px; }
+	#content-box-3 .contact-item i{ font-size: 16px; }
+}
+/* Narrow tablets: Education and Experience side by side, Contacts on its own row */
+@media(min-width:721px) and (max-width:960px){
+	.banner .content-grid-3{ grid-template-columns: 1fr 1fr; }
+	#content-box-3{ grid-column: 1 / -1; }
+}
